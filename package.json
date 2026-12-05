@@ -72,6 +72,7 @@
 		"yaml": "catalog:testing"
 	},
 	"peerDependencies": {
+		"@typescript-eslint/utils": "*",
 		"eslint": "*",
 		"typescript": ">=4.7.0"
 	},
